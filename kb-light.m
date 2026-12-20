@@ -197,7 +197,7 @@ int main(int argc, const char * argv[]) {
                 applyBrightness(level);
                 printStatus();
             } else {
-                printf("Usage: kb-light [auto | on | off | toggle | up | down | <0-100> | status | daemon]\n");
+                printf("Usage: kb-light [status | on | off | toggle | up | down | <0-100> | auto | sensor-on | sensor-off | daemon]\n");
                 return 1;
             }
         }
